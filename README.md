@@ -1,38 +1,77 @@
-# api-vue-cfc
+# API Vue — Exercices CPNV
 
-This template should help get you started developing with Vue 3 in Vite.
+Petite application **Vue.js 3** (Option API) qui récupère des articles depuis l'API publique
+[JSONPlaceholder](https://jsonplaceholder.typicode.com/) et les affiche avec un effet **Liquid Glass**.
 
-## Recommended IDE Setup
+Projet réalisé dans le cadre du module Vue.js au CPNV.
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+## Prérequis
 
-## Recommended Browser Setup
+À installer sur ta machine avant de commencer :
 
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
+- [Node.js](https://nodejs.org/) (version LTS), qui inclut npm
+- [Git](https://git-scm.com/)
+- Un éditeur de code, par exemple [Visual Studio Code](https://code.visualstudio.com/)
+- **Google Chrome** ou **Microsoft Edge** pour voir l'effet Liquid Glass complet
 
-## Customize configuration
+Pour vérifier que Node.js et npm sont installés :
 
-See [Vite Configuration Reference](https://vite.dev/config/).
-
-## Project Setup
-
-```sh
-npm install
+```shell
+node -v
+npm -v
 ```
 
-### Compile and Hot-Reload for Development
+## Installation
 
-```sh
+1. Cloner le dépôt :
+
+   ```shell
+   git clone https://github.com/Ruben-rtc/API-Vue.git
+   cd API-Vue
+   ```
+
+2. Se placer sur la branche de l'exercice voulu :
+
+   ```shell
+   git switch Exercice1
+   ```
+
+3. Installer les dépendances :
+
+   ```shell
+   npm install
+   ```
+
+   Cette commande installe tout ce qui est listé dans `package.json`, notamment :
+
+   | Package   | Rôle                                    |
+   | --------- | --------------------------------------- |
+   | `vue`     | Le framework Vue.js 3                   |
+   | `vite`    | Le serveur de développement et le build |
+   | `liqvued` | Le composant pour l'effet Liquid Glass  |
+
+## Lancer le projet
+
+```shell
 npm run dev
 ```
 
-### Compile and Minify for Production
+Puis ouvrir l'adresse indiquée dans le terminal, généralement :
 
-```sh
-npm run build
+```text
+http://localhost:5173/
 ```
+
+## Branches
+
+| Branche     | Contenu                                           |
+| ----------- | ------------------------------------------------- |
+| `main`      | Uniquement ce README                              |
+| `Exercice1` | Affichage des articles de l'API avec Liquid Glass |
+
+## Notes
+
+- **Liquid Glass** : la réfraction complète ne fonctionne que dans les navigateurs basés sur
+  Chromium (Chrome, Edge, Opera). Firefox et Safari affichent un simple flou à la place.
+- Les images des articles viennent de [Picsum Photos](https://picsum.photos/). Il faut donc une
+  connexion internet pour les voir.
